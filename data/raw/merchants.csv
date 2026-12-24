@@ -1,0 +1,182 @@
+merchant_id,merchant_name,category,city
+M0001,Kopi Senja,Makanan & Minuman,Jakarta
+M0002,Warung Bu Tini,Makanan & Minuman,Yogyakarta
+M0003,Bakmi Ayam Jaya,Makanan & Minuman,Surabaya
+M0004,Sate Pak Kumis,Makanan & Minuman,Yogyakarta
+M0005,Es Teh Manis Co,Makanan & Minuman,Jakarta
+M0006,Roti Bakar 88,Makanan & Minuman,Yogyakarta
+M0007,Ayam Geprek Mantap,Makanan & Minuman,Bandung
+M0008,Seblak Teh Rina,Makanan & Minuman,Makassar
+M0009,Martabak Bangka Asli,Makanan & Minuman,Jakarta
+M0010,Kedai Kopi Lima,Makanan & Minuman,Jakarta
+M0011,Kopi Senja Jakarta,Makanan & Minuman,Jakarta
+M0012,Warung Bu Tini Jakarta,Makanan & Minuman,Jakarta
+M0013,Bakmi Ayam Jaya Denpasar,Makanan & Minuman,Denpasar
+M0014,Sate Pak Kumis Jakarta,Makanan & Minuman,Jakarta
+M0015,Es Teh Manis Co Jakarta,Makanan & Minuman,Jakarta
+M0016,Roti Bakar 88 Medan,Makanan & Minuman,Medan
+M0017,Ayam Geprek Mantap Jakarta,Makanan & Minuman,Jakarta
+M0018,Seblak Teh Rina Jakarta,Makanan & Minuman,Jakarta
+M0019,Martabak Bangka Asli Semarang,Makanan & Minuman,Semarang
+M0020,Kedai Kopi Lima Surabaya,Makanan & Minuman,Surabaya
+M0021,Kopi Senja Medan,Makanan & Minuman,Medan
+M0022,Warung Bu Tini Semarang,Makanan & Minuman,Semarang
+M0023,Bakmi Ayam Jaya Jakarta,Makanan & Minuman,Jakarta
+M0024,Sate Pak Kumis Semarang,Makanan & Minuman,Semarang
+M0025,Es Teh Manis Co Medan,Makanan & Minuman,Medan
+M0026,Roti Bakar 88 Surabaya,Makanan & Minuman,Surabaya
+M0027,Ayam Geprek Mantap Yogyakarta,Makanan & Minuman,Yogyakarta
+M0028,Seblak Teh Rina Surabaya,Makanan & Minuman,Surabaya
+M0029,Martabak Bangka Asli Bandung,Makanan & Minuman,Bandung
+M0030,Kedai Kopi Lima Yogyakarta,Makanan & Minuman,Yogyakarta
+M0031,Kopi Senja Jakarta 2,Makanan & Minuman,Jakarta
+M0032,Warung Bu Tini Bandung,Makanan & Minuman,Bandung
+M0033,Bakmi Ayam Jaya Jakarta 2,Makanan & Minuman,Jakarta
+M0034,Sate Pak Kumis Yogyakarta,Makanan & Minuman,Yogyakarta
+M0035,Es Teh Manis Co Semarang,Makanan & Minuman,Semarang
+M0036,Roti Bakar 88 Surabaya 2,Makanan & Minuman,Surabaya
+M0037,Ayam Geprek Mantap Jakarta 2,Makanan & Minuman,Jakarta
+M0038,Seblak Teh Rina Makassar,Makanan & Minuman,Makassar
+M0039,Martabak Bangka Asli Surabaya,Makanan & Minuman,Surabaya
+M0040,Kedai Kopi Lima Jakarta,Makanan & Minuman,Jakarta
+M0041,Kopi Senja Jakarta 3,Makanan & Minuman,Jakarta
+M0042,Warung Bu Tini Bandung 2,Makanan & Minuman,Bandung
+M0043,Bakmi Ayam Jaya Jakarta 3,Makanan & Minuman,Jakarta
+M0044,Sate Pak Kumis Medan,Makanan & Minuman,Medan
+M0045,Es Teh Manis Co Semarang 2,Makanan & Minuman,Semarang
+M0046,Roti Bakar 88 Jakarta,Makanan & Minuman,Jakarta
+M0047,Ayam Geprek Mantap Bandung,Makanan & Minuman,Bandung
+M0048,Seblak Teh Rina Jakarta 2,Makanan & Minuman,Jakarta
+M0049,Martabak Bangka Asli Jakarta,Makanan & Minuman,Jakarta
+M0050,Kedai Kopi Lima Semarang,Makanan & Minuman,Semarang
+M0051,Kopi Senja Jakarta 4,Makanan & Minuman,Jakarta
+M0052,Warung Bu Tini Makassar,Makanan & Minuman,Makassar
+M0053,Bakmi Ayam Jaya Bandung,Makanan & Minuman,Bandung
+M0054,Sate Pak Kumis Jakarta 2,Makanan & Minuman,Jakarta
+M0055,Es Teh Manis Co Denpasar,Makanan & Minuman,Denpasar
+M0056,Roti Bakar 88 Bandung,Makanan & Minuman,Bandung
+M0057,Ayam Geprek Mantap Jakarta 3,Makanan & Minuman,Jakarta
+M0058,Seblak Teh Rina Bandung,Makanan & Minuman,Bandung
+M0059,GoJalan,Transportasi,Denpasar
+M0060,OjekKu,Transportasi,Surabaya
+M0061,TransKota,Transportasi,Surabaya
+M0062,Parkir Pintar,Transportasi,Bandung
+M0063,KeretaKu,Transportasi,Jakarta
+M0064,BisNusa,Transportasi,Jakarta
+M0065,GoJalan Bandung,Transportasi,Bandung
+M0066,OjekKu Makassar,Transportasi,Makassar
+M0067,TransKota Yogyakarta,Transportasi,Yogyakarta
+M0068,Parkir Pintar Jakarta,Transportasi,Jakarta
+M0069,KeretaKu Surabaya,Transportasi,Surabaya
+M0070,BisNusa Jakarta,Transportasi,Jakarta
+M0071,GoJalan Surabaya,Transportasi,Surabaya
+M0072,OjekKu Semarang,Transportasi,Semarang
+M0073,TransKota Jakarta,Transportasi,Jakarta
+M0074,Parkir Pintar Medan,Transportasi,Medan
+M0075,KeretaKu Bandung,Transportasi,Bandung
+M0076,BisNusa Semarang,Transportasi,Semarang
+M0077,GoJalan Makassar,Transportasi,Makassar
+M0078,OjekKu Semarang 2,Transportasi,Semarang
+M0079,TransKota Makassar,Transportasi,Makassar
+M0080,Parkir Pintar Medan 2,Transportasi,Medan
+M0081,KeretaKu Bandung 2,Transportasi,Bandung
+M0082,BisNusa Jakarta 2,Transportasi,Jakarta
+M0083,GoJalan Jakarta,Transportasi,Jakarta
+M0084,OjekKu Medan,Transportasi,Medan
+M0085,TransKota Jakarta 2,Transportasi,Jakarta
+M0086,Parkir Pintar Makassar,Transportasi,Makassar
+M0087,KeretaKu Surabaya 2,Transportasi,Surabaya
+M0088,BisNusa Yogyakarta,Transportasi,Yogyakarta
+M0089,GoJalan Surabaya 2,Transportasi,Surabaya
+M0090,OjekKu Denpasar,Transportasi,Denpasar
+M0091,TransKota Jakarta 3,Transportasi,Jakarta
+M0092,Parkir Pintar Surabaya,Transportasi,Surabaya
+M0093,KeretaKu Medan,Transportasi,Medan
+M0094,BisNusa Jakarta 3,Transportasi,Jakarta
+M0095,BelanjaKita,Belanja Online,Jakarta
+M0096,PasarDigital,Belanja Online,Makassar
+M0097,TokoSerba,Belanja Online,Medan
+M0098,LapakMurah,Belanja Online,Jakarta
+M0099,MallOnline,Belanja Online,Semarang
+M0100,GrosirNet,Belanja Online,Jakarta
+M0101,BelanjaKita Jakarta,Belanja Online,Jakarta
+M0102,PasarDigital Semarang,Belanja Online,Semarang
+M0103,TokoSerba Jakarta,Belanja Online,Jakarta
+M0104,LapakMurah Bandung,Belanja Online,Bandung
+M0105,MallOnline Jakarta,Belanja Online,Jakarta
+M0106,GrosirNet Medan,Belanja Online,Medan
+M0107,BelanjaKita Bandung,Belanja Online,Bandung
+M0108,PasarDigital Jakarta,Belanja Online,Jakarta
+M0109,TokoSerba Makassar,Belanja Online,Makassar
+M0110,LapakMurah Medan,Belanja Online,Medan
+M0111,MallOnline Jakarta 2,Belanja Online,Jakarta
+M0112,GrosirNet Denpasar,Belanja Online,Denpasar
+M0113,BelanjaKita Jakarta 2,Belanja Online,Jakarta
+M0114,PasarDigital Jakarta 2,Belanja Online,Jakarta
+M0115,TokoSerba Surabaya,Belanja Online,Surabaya
+M0116,LapakMurah Jakarta,Belanja Online,Jakarta
+M0117,MallOnline Semarang,Belanja Online,Semarang
+M0118,GrosirNet Bandung,Belanja Online,Bandung
+M0119,BelanjaKita Makassar,Belanja Online,Makassar
+M0120,PasarDigital Jakarta 3,Belanja Online,Jakarta
+M0121,TokoSerba Jakarta 2,Belanja Online,Jakarta
+M0122,LapakMurah Surabaya,Belanja Online,Surabaya
+M0123,MallOnline Jakarta 3,Belanja Online,Jakarta
+M0124,PulsaKilat,Pulsa & Data,Makassar
+M0125,DataMurah,Pulsa & Data,Yogyakarta
+M0126,IsiUlang Pro,Pulsa & Data,Medan
+M0127,KuotaKu,Pulsa & Data,Yogyakarta
+M0128,PulsaKilat Jakarta,Pulsa & Data,Jakarta
+M0129,DataMurah Jakarta,Pulsa & Data,Jakarta
+M0130,IsiUlang Pro Surabaya,Pulsa & Data,Surabaya
+M0131,KuotaKu Medan,Pulsa & Data,Medan
+M0132,PulsaKilat Surabaya,Pulsa & Data,Surabaya
+M0133,DataMurah Jakarta 2,Pulsa & Data,Jakarta
+M0134,IsiUlang Pro Semarang,Pulsa & Data,Semarang
+M0135,KuotaKu Jakarta,Pulsa & Data,Jakarta
+M0136,PulsaKilat Bandung,Pulsa & Data,Bandung
+M0137,DataMurah Jakarta 3,Pulsa & Data,Jakarta
+M0138,IsiUlang Pro Bandung,Pulsa & Data,Bandung
+M0139,KuotaKu Surabaya,Pulsa & Data,Surabaya
+M0140,PulsaKilat Makassar,Pulsa & Data,Makassar
+M0141,DataMurah Yogyakarta,Pulsa & Data,Yogyakarta
+M0142,IsiUlang Pro Jakarta,Pulsa & Data,Jakarta
+M0143,KuotaKu Yogyakarta,Pulsa & Data,Yogyakarta
+M0144,PulsaKilat Medan,Pulsa & Data,Medan
+M0145,DataMurah Semarang,Pulsa & Data,Semarang
+M0146,PLN Token,Tagihan,Makassar
+M0147,PDAM Online,Tagihan,Medan
+M0148,BPJS Bayar,Tagihan,Jakarta
+M0149,Internet Rumah,Tagihan,Surabaya
+M0150,TV Kabel Plus,Tagihan,Surabaya
+M0151,PLN Token Bandung,Tagihan,Bandung
+M0152,PDAM Online Denpasar,Tagihan,Denpasar
+M0153,BPJS Bayar Semarang,Tagihan,Semarang
+M0154,Internet Rumah Surabaya,Tagihan,Surabaya
+M0155,TV Kabel Plus Makassar,Tagihan,Makassar
+M0156,PLN Token Yogyakarta,Tagihan,Yogyakarta
+M0157,PDAM Online Jakarta,Tagihan,Jakarta
+M0158,BPJS Bayar Makassar,Tagihan,Makassar
+M0159,Internet Rumah Surabaya 2,Tagihan,Surabaya
+M0160,Bioskop XXI Mitra,Hiburan,Bandung
+M0161,StreamFlix,Hiburan,Bandung
+M0162,GameVoucher,Hiburan,Makassar
+M0163,KaraokeKu,Hiburan,Jakarta
+M0164,TiketKonser,Hiburan,Surabaya
+M0165,Bioskop XXI Mitra Semarang,Hiburan,Semarang
+M0166,StreamFlix Makassar,Hiburan,Makassar
+M0167,GameVoucher Jakarta,Hiburan,Jakarta
+M0168,KaraokeKu Jakarta,Hiburan,Jakarta
+M0169,TiketKonser Makassar,Hiburan,Makassar
+M0170,Bioskop XXI Mitra Yogyakarta,Hiburan,Yogyakarta
+M0171,StreamFlix Surabaya,Hiburan,Surabaya
+M0172,GameVoucher Surabaya,Hiburan,Surabaya
+M0173,Apotek Sehat,Kesehatan,Bandung
+M0174,Klinik Pratama,Kesehatan,Semarang
+M0175,Lab Medika,Kesehatan,Bandung
+M0176,Apotek 24 Jam,Kesehatan,Yogyakarta
+M0177,Apotek Sehat Jakarta,Kesehatan,Jakarta
+M0178,Klinik Pratama Medan,Kesehatan,Medan
+M0179,Lab Medika Jakarta,Kesehatan,Jakarta
+M0180,Apotek 24 Jam Makassar,Kesehatan,Makassar
+M0181,Apotek Sehat Jakarta 2,Kesehatan,Jakarta
