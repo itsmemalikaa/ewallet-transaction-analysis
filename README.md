@@ -4,7 +4,7 @@ Analisis perilaku pengguna aplikasi dompet digital selama 2025: pertumbuhan tran
 kegagalan pembayaran, retensi, segmentasi pelanggan (RFM), dan deteksi transaksi mencurigakan.
 Hasil akhirnya berupa rekomendasi untuk tim marketing, produk, dan risk, plus dashboard interaktif.
 
-**Tools:** SQL (SQLite) · Python (pandas, matplotlib, seaborn) · Streamlit + Plotly
+**Tools:** SQL (SQLite) · Python (pandas, matplotlib, seaborn, scikit-learn) · Streamlit + Plotly
 
 ![Dashboard](images/dashboard.png)
 
@@ -65,6 +65,35 @@ dan sengaja diberi data kotor (duplikat, nilai kosong) supaya ada proses cleanin
 
 Analisis lengkap ada di [`notebooks/analysis.ipynb`](notebooks/analysis.ipynb).
 
+## Model prediksi churn
+
+Lanjutan dari temuan retensi: model untuk menandai user aktif yang kemungkinan **berhenti bertransaksi dalam 90 hari ke depan**,
+supaya kampanye win-back bisa dijalankan sebelum user benar-benar hilang.
+
+- **Data:** perilaku user s.d. 30 Sep 2025 sebagai fitur, aktivitas 1 Okt - 29 Des 2025 sebagai label (churn rate 23,1%)
+- **Fitur:** recency, frekuensi, nilai transaksi, tren aktivitas 30 hari terakhir, porsi promo & PayLater, jumlah gagal, channel akuisisi, dll.
+- **Model:** Logistic Regression, Random Forest, dan Gradient Boosting dibandingkan dengan 5-fold cross validation. Random Forest terpilih.
+
+| Metrik (data test) | Nilai |
+|---|---|
+| ROC-AUC | 0,914 |
+| Recall churn (threshold 0,5) | 79,7% |
+| Precision churn (threshold 0,5) | 92,6% |
+
+**Hasilnya:** faktor terkuat adalah lama tidak bertransaksi, jumlah transaksi 30 hari terakhir, dan channel akuisisi.
+Per 31 Des 2025, **301 user (18,2%) berisiko tinggi churn**, dan user berisiko sedang-tinggi menyumbang sekitar
+**Rp387 juta GMV per bulan**. 63% user dari promo masuk kategori berisiko.
+
+<p float="left">
+  <img src="images/churn_evaluasi.png" width="100%">
+</p>
+<p float="left">
+  <img src="images/churn_importance.png" width="49%">
+  <img src="images/churn_risiko_channel.png" width="49%">
+</p>
+
+Detailnya di [`notebooks/churn_model.ipynb`](notebooks/churn_model.ipynb).
+
 ## Struktur project
 
 ```
@@ -76,8 +105,13 @@ Analisis lengkap ada di [`notebooks/analysis.ipynb`](notebooks/analysis.ipynb).
 ├── scripts/
 │   ├── generate_data.py   # pembuat dataset sintetis
 │   └── load_db.py         # import CSV ke SQLite + cleaning
-├── src/db.py              # helper koneksi & pemanggil query
-├── notebooks/analysis.ipynb
+├── src/
+│   ├── db.py              # helper koneksi & pemanggil query
+│   ├── features.py        # feature engineering untuk model churn
+│   └── churn.py           # pipeline model & scoring risiko churn
+├── notebooks/
+│   ├── analysis.ipynb     # analisis bisnis (EDA, cohort, RFM, fraud)
+│   └── churn_model.ipynb  # model prediksi churn
 ├── dashboard/app.py       # dashboard Streamlit
 └── images/                # grafik hasil analisis
 ```
@@ -89,14 +123,13 @@ pip install -r requirements.txt
 
 python scripts/load_db.py            # buat database data/ewallet.db
 streamlit run dashboard/app.py       # buka dashboard di http://localhost:8501
-jupyter notebook notebooks/          # buka notebook analisis
+jupyter notebook notebooks/          # buka notebook analisis & model churn
 ```
 
 Kalau mau membuat ulang dataset dari awal: `python scripts/generate_data.py` (hasilnya sama karena memakai seed tetap).
 
 ## Pengembangan selanjutnya
 
-- Model prediksi churn (logistic regression / random forest)
 - Desain A/B test untuk mengukur efek kampanye win-back
 - Versi dashboard di Power BI
 
