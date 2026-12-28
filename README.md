@@ -94,6 +94,22 @@ Per 31 Des 2025, **301 user (18,2%) berisiko tinggi churn**, dan user berisiko s
 
 Detailnya di [`notebooks/churn_model.ipynb`](notebooks/churn_model.ipynb).
 
+Hasil scoring juga tersedia di dashboard, di tab **Risiko Churn**: sebaran risiko, komposisi per channel, dan
+daftar user prioritas win-back yang bisa diunduh sebagai CSV untuk tim CRM.
+
+![Tab risiko churn](images/dashboard_churn.png)
+
+## Rencana A/B test kampanye win-back
+
+Supaya efek kampanye bisa dibuktikan (bukan diasumsikan), disusun rencana eksperimen di
+[`docs/ab_test_winback.md`](docs/ab_test_winback.md): hipotesis, desain randomisasi, metrik utama & guardrail,
+perhitungan jumlah sampel, cara analisis, dan kriteria keputusan.
+
+Temuan pentingnya: tanpa kampanye hanya **9,1%** user berisiko tinggi yang bertransaksi lagi dalam 30 hari.
+Untuk mendeteksi kenaikan 10 poin dibutuhkan **378 user**, sedangkan yang tersedia saat ini baru 301. Karena itu
+peserta dikumpulkan bertahap dari scoring mingguan. Angka-angkanya bisa dihitung ulang dengan
+`python scripts/ab_test_plan.py`.
+
 ## Struktur project
 
 ```
@@ -104,7 +120,8 @@ Detailnya di [`notebooks/churn_model.ipynb`](notebooks/churn_model.ipynb).
 │   └── analysis.sql       # 12 query analisis bisnis
 ├── scripts/
 │   ├── generate_data.py   # pembuat dataset sintetis
-│   └── load_db.py         # import CSV ke SQLite + cleaning
+│   ├── load_db.py         # import CSV ke SQLite + cleaning
+│   └── ab_test_plan.py    # baseline & jumlah sampel A/B test
 ├── src/
 │   ├── db.py              # helper koneksi & pemanggil query
 │   ├── features.py        # feature engineering untuk model churn
@@ -112,7 +129,8 @@ Detailnya di [`notebooks/churn_model.ipynb`](notebooks/churn_model.ipynb).
 ├── notebooks/
 │   ├── analysis.ipynb     # analisis bisnis (EDA, cohort, RFM, fraud)
 │   └── churn_model.ipynb  # model prediksi churn
-├── dashboard/app.py       # dashboard Streamlit
+├── dashboard/app.py       # dashboard Streamlit (ringkasan + risiko churn)
+├── docs/ab_test_winback.md
 └── images/                # grafik hasil analisis
 ```
 
@@ -130,7 +148,8 @@ Kalau mau membuat ulang dataset dari awal: `python scripts/generate_data.py` (ha
 
 ## Pengembangan selanjutnya
 
-- Desain A/B test untuk mengukur efek kampanye win-back
+- Deploy dashboard ke Streamlit Community Cloud
+- Retraining model churn terjadwal dengan beberapa periode cutoff
 - Versi dashboard di Power BI
 
 ---
